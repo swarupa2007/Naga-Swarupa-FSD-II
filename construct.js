@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class LibraryBook {
     bookTitle;
     author;
@@ -34,4 +32,5 @@ book1.displayDetails();
 book2.displayDetails();
 book2.price = 1000;
 console.log(`Updated Final Price: ₹${book2.calculateFinalPrice()}`);
+export {};
 //# sourceMappingURL=construct.js.map

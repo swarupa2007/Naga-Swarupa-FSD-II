@@ -1,11 +1,21 @@
 {
   "name": "c4-fsd-ii",
   "version": "1.0.0",
+    "type": "module",
   "description": "",
+  "homepage": "https://github.com/swarupa2007/Naga-Swarupa-FSD-II#readme",
+  "bugs": {
+    "url": "https://github.com/swarupa2007/Naga-Swarupa-FSD-II/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/swarupa2007/Naga-Swarupa-FSD-II.git"
+  },
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
+  "type": "module",
   "main": "datatypes.js",
+  "types": "./datatypes.d.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   }

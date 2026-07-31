@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 function calRideNormal(price, tip) {
     return price + tip;
 }
@@ -15,4 +13,5 @@ const totA = calRideNormal(rideCost, rideTip);
 console.log(`Total ride cost in Normal ${totA}`);
 const totB = calRideArrow(rideCost, rideTip);
 console.log(`Total ride cost in Arrow ${totB}`);
+export {};
 //# sourceMappingURL=arrow.js.map

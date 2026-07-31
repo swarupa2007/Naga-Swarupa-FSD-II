@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let Name = ("hello my first program");
 let Age = 15;
 let isMember = true;
@@ -12,4 +10,5 @@ function displayUserProfile(name, age, active) {
     console.log(`Status:${active ? "Active" : "Inactive"}`);
 }
 displayUserProfile(Name, Age, isMember);
+export {};
 //# sourceMappingURL=datatypes.js.map

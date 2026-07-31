@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class Student {
     // PUBLIC: Anyone can access
     studentName;
@@ -56,4 +54,5 @@ student1.viewResult("abc123");
 // Child Class Object
 const sportsStudent = new SportsStudent("Anjali", 88, "pass123");
 sportsStudent.addAttendance();
+export {};
 //# sourceMappingURL=access.js.map

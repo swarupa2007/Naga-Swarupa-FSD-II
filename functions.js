@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 function visited(place) {
     console.log(`I went to ${place}`);
 }
@@ -24,4 +22,5 @@ sendMessage(987654321);
 sendMessage(987654321, "Hello how are you??");
 const tot = calculateTotal(10, 75, 68, 100);
 console.log(`Total marks are:${tot}`);
+export {};
 //# sourceMappingURL=functions.js.map

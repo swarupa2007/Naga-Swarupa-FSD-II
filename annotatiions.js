@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let collegeName = "SVECW";
 let estdYear = 2000;
 let isWomenclg = true;
@@ -13,4 +11,5 @@ const info = getClgInfo(collegeName, estdYear);
 console.log(info);
 console.log(`Branches:${branches.join(",")}`);
 console.log(`Is it an women's college?${isWomenclg ? "Yes it is!" : "No"}`);
+export {};
 //# sourceMappingURL=annotatiions.js.map
